@@ -1018,3 +1018,97 @@
     &.is-ended { color: #ef7d76; }
   }
 }
+
+/* ---- 광고판 (component/promo.html · _data/promos.yml) --------------------- */
+/* 프로필 바로 아래 협찬 카드 한 장. 9:16 표지를 왼쪽에 세우고, 금색 테두리로 다른
+   줄과 갈라 둔다 — 광고라는 게 한눈에 보여야 하고(위의 '광고' 알약), 그래도
+   카드 전체가 누를 자리라 버튼처럼 읽혀야 한다. */
+.hub {
+  &-promo-group {
+    margin: -0.75rem 0 2.25rem;
+  }
+
+  &-promo {
+    @include transition(all .2s ease-out);
+    background:
+      linear-gradient(135deg, rgba(255, 214, 92, .10) 0%, rgba(255, 150, 60, .06) 60%, rgba(0, 0, 0, .3) 100%);
+    border: 1px solid rgba(255, 196, 77, .38);
+    border-radius: 14px;
+    display: flex;
+    gap: 0.95rem;
+    margin-bottom: 0.6rem;
+    padding: 0.65rem;
+    text-decoration: none;
+
+    &:hover,
+    &:focus {
+      border-color: rgba(255, 196, 77, .8);
+      transform: translateY(-1px);
+    }
+
+    &-art {
+      border-radius: 9px;
+      flex-shrink: 0;
+      overflow: hidden;
+      width: 5.6rem;
+
+      img {
+        aspect-ratio: 9 / 16;
+        display: block;
+        height: auto;
+        margin: 0;
+        object-fit: cover;
+        width: 100%;
+      }
+    }
+
+    &-text {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      justify-content: center;
+      min-width: 0;
+    }
+
+    &-tag {
+      align-items: baseline;
+      color: $grey-1;
+      display: inline-flex;
+      font-size: 0.68rem;
+      gap: 0.4rem;
+
+      b {
+        border: 1px solid rgba(255, 255, 255, .28);
+        border-radius: 4px;
+        color: $default-tint;
+        font-size: 0.62rem;
+        font-weight: 700;
+        padding: 0.05rem 0.3rem;
+      }
+    }
+
+    &-label {
+      color: $default-color;
+      font-size: 1.02rem;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    &-note {
+      color: $default-tint;
+      font-size: 0.76rem;
+      line-height: 1.45;
+    }
+
+    &-cta {
+      align-self: flex-start;
+      background: linear-gradient(90deg, #ffd65c, #ff9f45);
+      border-radius: 999px;
+      color: #1c1d20;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-top: 0.25rem;
+      padding: 0.38rem 0.9rem;
+    }
+  }
+}

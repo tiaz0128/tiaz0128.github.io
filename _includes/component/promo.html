@@ -1,0 +1,41 @@
+{%- comment -%}
+  광고판 — _data/promos.yml 의 협찬 카드. 프로필 바로 아래, 다른 구역보다 먼저 선다:
+  협찬 계약이 "프로필 링크의 첫 링크"를 요구해서다. 카드 전체가 광고주의 추적 링크 하나다.
+  '광고' 표시는 지우지 않는다(유료 협찬 표기).
+  until 이 지난 카드는 빌드에서 빼고, 빌드 뒤에 날이 지나면 hub_promo 스크립트가 숨긴다.
+{%- endcomment -%}
+{%- assign now_s = site.time | date: '%s' | plus: 0 -%}
+{%- assign promo_live = 0 -%}
+{%- for p in site.data.promos -%}
+{%- assign end_s = p.until | date: '%s' | plus: 86400 -%}
+{%- if p.until == nil or end_s > now_s -%}{%- assign promo_live = promo_live | plus: 1 -%}{%- endif -%}
+{%- endfor -%}
+{%- if promo_live > 0 %}
+<section class="hub-promo-group">
+  {%- for p in site.data.promos -%}
+  {%- assign end_s = p.until | date: '%s' | plus: 86400 -%}
+  {%- if p.until and end_s <= now_s -%}{%- continue -%}{%- endif %}
+  <a class="hub-promo" href="{{ p.url }}" target="_blank" rel="noopener sponsored"
+     {% if p.until %}data-until="{{ p.until | date: '%Y-%m-%d' }}T23:59:59+09:00"{% endif %}>
+    {%- if p.image %}
+    <span class="hub-promo-art"><img src="{{ p.image | prepend: site.baseurl }}" alt="" loading="eager"></span>
+    {%- endif %}
+    <span class="hub-promo-text">
+      <span class="hub-promo-tag"><b>{% include component/tr.html ko="광고" en="Ad" ja="広告" zh="广告" es="Anuncio" it="Annuncio" fr="Pub" %}</b>{{ p.sponsor }}</span>
+      <span class="hub-promo-label">{% include component/tr-of.html o=p k='label' %}</span>
+      {% if p.note %}<span class="hub-promo-note">{% include component/tr-of.html o=p k='note' %}</span>{% endif %}
+      <span class="hub-promo-cta">{% include component/tr-of.html o=p k='cta' %} ↗</span>
+    </span>
+  </a>
+  {%- endfor %}
+</section>
+<script>
+  // 빌드는 날마다 돌지 않는다 — 기한이 지난 카드는 열 때 스스로 숨는다.
+  document.querySelectorAll('.hub-promo[data-until]').forEach(function (a) {
+    if (Date.now() > Date.parse(a.dataset.until)) a.remove();
+  });
+  document.querySelectorAll('.hub-promo-group').forEach(function (g) {
+    if (!g.querySelector('.hub-promo')) g.remove();
+  });
+</script>
+{%- endif -%}

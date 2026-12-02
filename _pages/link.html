@@ -35,6 +35,8 @@ tagline_fr: "👻 Apprenez le dev et le cloud par des histoires !"
     <p class="hub-tagline">{% include component/tr-of.html o=page k='tagline' %}</p>
   </header>
 
+  {% include component/promo.html %}
+
   {% for group in site.data.links %}
   {%- comment -%} 내보낸 덱이 하나도 없으면 구역째 뺀다 — 제목만 덩그러니 서지 않게. {%- endcomment -%}
   {% assign deck_n = site.data.decks | size %}{% if group.hidden %}{% continue %}{% endif %}

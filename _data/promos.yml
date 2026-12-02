@@ -1,0 +1,20 @@
+# 광고판 — 링크 페이지(/link/) 맨 위, 프로필 바로 아래에 서는 협찬 카드.
+# 협찬 계약이 "프로필 링크 맨 위에 프로모션 링크"를 요구할 때 쓴다(AhaCreator: Linktree 첫 줄 = 여기).
+#
+# sponsor:  광고주 이름 (카드 위 '광고 · <sponsor>' 줄)
+# label:    카드 제목 · note: 그 아래 한두 줄 · cta: 버튼 글자   (*_en … 은 말별 문구, 없으면 영어 → 한국어)
+# url:      광고주가 준 추적 링크 그대로. 공식 사이트나 줄인 주소로 바꾸지 않는다 — 전환이 안 잡히면 대금이 깎인다.
+# image:    9:16 표지 (릴스 썸네일을 432×768 webp 로)
+# until:    이 날(한국 시간 자정)이 지나면 안 보인다. 빌드 때도 빼고, 다시 빌드하지 않아도 화면에서 스스로 숨는다.
+#           계약의 "Link in bio duration" 을 그대로 적는다. 지난 줄은 지워도 된다.
+
+- sponsor: Dreamina
+  label: "드리미나 블프 혜택"
+  label_en: "Dreamina Black Friday deals"
+  note: "$5로 Seedance 2.0 전 라인업 7일 무제한 · CapCut Pro면 구매 없이 최대 10개 무료 생성"
+  note_en: "$5 for 7 days of unlimited Seedance 2.0 · CapCut Pro members get up to 10 free generations"
+  cta: "혜택 보기"
+  cta_en: "See the deals"
+  url: https://dreamina.capcut.com/sv2/ZSsM3PJ6B/
+  image: /assets/img/promo/dreamina-bf.webp
+  until: 2026-12-16   # AhaCreator 계약: 프로필 링크 14일 (12-02 게시)
