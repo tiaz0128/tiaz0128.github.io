@@ -1,5 +1,58 @@
 [
  {
+  "id": "yt-monetize",
+  "date": "2026-12-02",
+  "published": "2026-12-02T16:14:54+0900",
+  "title": "개발자가 해본 유튜브 수익화",
+  "title_en": "A developer tries YouTube monetization",
+  "title_ja": "開発者がやってみたYouTube収益化",
+  "title_zh": "开发者亲测 YouTube 变现",
+  "cards": 15,
+  "covers": {
+   "ko": "/assets/img/decks/yt-monetize-ko.webp"
+  },
+  "links": [
+   {
+    "card": 6,
+    "label": "YouTube 크리에이터",
+    "label_en": "YouTube Creators",
+    "note": "New! YouTube 파트너 프로그램 업데이트 (2027년 가입 요건)",
+    "note_en": "YouTube Partner Program update (the 2027 bar)",
+    "note_ja": "YouTubeパートナープログラムの更新（2027年の参加要件）",
+    "note_zh": "YouTube 合作伙伴计划更新（2027 年门槛）",
+    "url": "https://www.youtube.com/watch?v=OngJyKkSq8c",
+    "icon": "youtube",
+    "thumb": "/assets/img/decks/yt-monetize-t48ef5bcc61.webp"
+   },
+   {
+    "card": 9,
+    "label": "Last Week Tonight (HBO)",
+    "label_en": "Last Week Tonight with John Oliver (HBO)",
+    "note": "AI 슬롭 편 — 아빠 고양이 영상부터 슬롭으로 돈 버는 구조까지",
+    "note_en": "AI Slop — from the single-dad cat video to how slop makes money",
+    "note_ja": "AIスロップ回 — シングルファーザー猫の動画から稼ぐ仕組みまで",
+    "note_zh": "AI 垃圾内容一期：从单亲爸爸猫视频到赚钱套路",
+    "url": "https://www.youtube.com/watch?v=TWpg1RmzAbc&t=0s",
+    "icon": "youtube",
+    "start": 0,
+    "at": "0:00",
+    "thumb": "/assets/img/decks/yt-monetize-tc0218c2734.webp"
+   },
+   {
+    "card": 10,
+    "label": "Forbes",
+    "label_en": "Forbes",
+    "note": "AI 슬롭이 유튜브를 바꾸고 있다, CEO는 사람다움을 지키려 한다",
+    "note_en": "AI Slop Is Transforming YouTube. Its CEO Wants To Keep It Human",
+    "note_ja": "AIスロップがYouTubeを変える、CEOは人間らしさを守りたい",
+    "note_zh": "AI 垃圾内容正在改变 YouTube，CEO 想保留人味",
+    "url": "https://www.youtube.com/watch?v=1HC1Id_pBAU",
+    "icon": "youtube",
+    "thumb": "/assets/img/decks/yt-monetize-t773826be69.webp"
+   }
+  ]
+ },
+ {
   "id": "storytelling",
   "date": "2026-11-25",
   "published": "2026-11-26T00:47:42+0900",
