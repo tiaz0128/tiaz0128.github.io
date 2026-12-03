@@ -1,5 +1,76 @@
 [
  {
+  "id": "sns-sustain",
+  "date": "2026-12-03",
+  "published": "2026-12-03T13:07:18+0900",
+  "title": "SNS 수익화, 계속할 수 있을까?",
+  "title_en": "Can social media income last?",
+  "title_ja": "SNSの収益化、続けられる？",
+  "title_zh": "社交媒体变现，能持续吗？",
+  "cards": 14,
+  "covers": {
+   "ko": "/assets/img/decks/sns-sustain-ko.webp"
+  },
+  "links": [
+   {
+    "card": 5,
+    "label": "주언규 joo earn gyu",
+    "label_en": "Joo Earn Gyu",
+    "note": "남는 게 없는 유튜브 수익 현실 — 1.2억 뷰, 쇼츠, 릴스가 실제로 번 돈",
+    "note_en": "What YouTube actually pays — 120M views, Shorts and Reels in real numbers",
+    "note_ja": "残らないYouTube収益の現実 — 1.2億回再生・ショート・リールの実収入",
+    "note_zh": "YouTube 收益的现实 — 1.2 亿播放、Shorts 和 Reels 的真实收入",
+    "url": "https://www.youtube.com/watch?v=BgYndyXY3OQ&t=24s",
+    "icon": "youtube",
+    "start": 24,
+    "at": "0:24",
+    "parts": [
+     {
+      "start": 24,
+      "end": 42,
+      "at": "0:24",
+      "to": "0:42"
+     },
+     {
+      "start": 121,
+      "end": 139,
+      "at": "2:01",
+      "to": "2:19"
+     },
+     {
+      "start": 192,
+      "end": 213,
+      "at": "3:12",
+      "to": "3:33"
+     }
+    ],
+    "thumb": "/assets/img/decks/sns-sustain-tf45912860b.webp"
+   },
+   {
+    "card": 6,
+    "label": "Hustle Lab",
+    "label_en": "Hustle Lab",
+    "note": "유튜버들이 결국 유튜브를 접는 진짜 이유 — CPM과 RPM, 단가가 다른 이유",
+    "note_en": "Why YouTubers quit — CPM vs RPM and why rates differ",
+    "note_ja": "YouTuberが辞める本当の理由 — CPMとRPM、単価が違うわけ",
+    "note_zh": "YouTuber 最终放弃的真正原因 — CPM 与 RPM，单价为何不同",
+    "url": "https://www.youtube.com/watch?v=EJVQ3ffDF3c&t=167s",
+    "icon": "youtube",
+    "start": 167,
+    "at": "2:47",
+    "parts": [
+     {
+      "start": 167,
+      "end": 226,
+      "at": "2:47",
+      "to": "3:46"
+     }
+    ],
+    "thumb": "/assets/img/decks/sns-sustain-taee2b2f069.webp"
+   }
+  ]
+ },
+ {
   "id": "yt-monetize",
   "date": "2026-12-02",
   "published": "2026-12-02T16:14:54+0900",

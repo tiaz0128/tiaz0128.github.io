@@ -1,0 +1,9 @@
+{%- comment -%}
+  The borrowed part(s) of a video link, as orange chips under its label (component/deck.html).
+  `link.parts` (card_kit blog, from the clip's own record of what it cut): one chip a part, "▶ 0:24–0:42", and a tap
+  plays that part in the page's player (script/hub_video.html) — the author, 2026-12-03: "내가 영상에 쓴 부분들
+  블로그에 타임스탬프로 넣어주고". Without parts, `link.at` (the url's t=) says where it starts, as before.
+{%- endcomment -%}
+{%- if link.parts -%}<span class="hub-row-parts">{%- for p in link.parts -%}<span class="hub-row-at hub-part" data-start="{{ p.start }}"{% if p.end %} data-end="{{ p.end }}"{% endif %}>▶ {{ p.at }}–{{ p.to }}</span>{%- endfor -%}</span>
+{%- elsif link.at -%}<span class="hub-row-at">{% capture at_ko %}▶ {{ link.at }}부터{% endcapture %}{% capture at_en %}▶ from {{ link.at }}{% endcapture %}{% capture at_ja %}▶ {{ link.at }}から{% endcapture %}{% capture at_zh %}▶ 从 {{ link.at }}{% endcapture %}{% include component/tr.html ko=at_ko en=at_en ja=at_ja zh=at_zh es=at_en it=at_en fr=at_en %}</span>
+{%- endif -%}

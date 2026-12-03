@@ -104,7 +104,7 @@
         <span class="hub-video-mini" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.6 8.6 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.6 8.6 0 0 0-6 6C.1 13 .1 24 .1 24s0 11 1.4 16.3a8.6 8.6 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.6 8.6 0 0 0 6-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#f00"/><path d="M27 34V14l18 10z" fill="#fff"/></svg></span>
       </span>
       <span class="hub-row-text">
-        <span class="hub-row-label">{% include component/tr-of.html o=link k='label' %}</span>{%- if link.at -%}<span class="hub-row-at">{% capture at_ko %}▶ {{ link.at }}부터{% endcapture %}{% capture at_en %}▶ from {{ link.at }}{% endcapture %}{% capture at_ja %}▶ {{ link.at }}から{% endcapture %}{% capture at_zh %}▶ 从 {{ link.at }}{% endcapture %}{% include component/tr.html ko=at_ko en=at_en ja=at_ja zh=at_zh es=at_en it=at_en fr=at_en %}</span>{%- endif -%}
+        <span class="hub-row-label">{% include component/tr-of.html o=link k='label' %}</span>{%- include component/link-at.html link=link -%}
         {% if link.note %}<span class="hub-row-note">{% include component/tr-of.html o=link k='note' %}</span>{% endif %}
       </span>
       <span class="hub-row-arrow hub-video-state" aria-hidden="true">▶</span>
@@ -118,7 +118,7 @@
       </button>
       <a class="hub-video-meta" href="{{ link.url }}" target="_blank" rel="noopener">
         <span class="hub-row-text">
-          <span class="hub-row-label">{% include component/tr-of.html o=link k='label' %}</span>{%- if link.at -%}<span class="hub-row-at">{% capture at_ko %}▶ {{ link.at }}부터{% endcapture %}{% capture at_en %}▶ from {{ link.at }}{% endcapture %}{% capture at_ja %}▶ {{ link.at }}から{% endcapture %}{% capture at_zh %}▶ 从 {{ link.at }}{% endcapture %}{% include component/tr.html ko=at_ko en=at_en ja=at_ja zh=at_zh es=at_en it=at_en fr=at_en %}</span>{%- endif -%}
+          <span class="hub-row-label">{% include component/tr-of.html o=link k='label' %}</span>{%- include component/link-at.html link=link -%}
           {% if link.note %}<span class="hub-row-note">{% include component/tr-of.html o=link k='note' %}</span>{% endif %}
         </span>
         <span class="hub-row-arrow" aria-hidden="true">↗</span>
