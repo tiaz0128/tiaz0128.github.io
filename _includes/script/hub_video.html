@@ -1,53 +1,39 @@
 <script>
   /* 유튜브 영상 카드(component/deck.html): ▶을 누르면 그 자리에 플레이어를 들인다. 미리 띄우지 않는 이유는
      그 include 의 주석. youtube-nocookie 는 재생 전까지 쿠키를 굽지 않는 같은 플레이어다. playsinline: 아이폰에서
-     전체화면으로 튀지 않게.
-     구간 알약(.hub-part, component/link-at.html)을 누르면 그 구간(start~end)만 재생한다 — 작가, 2026-12-03:
-     "내가 영상에 쓴 부분들 블로그에 타임스탬프로". */
+     전체화면으로 튀지 않게. */
   (() => {
-    const frame = (vid, start, end, title) => {
-      const f = document.createElement('iframe');
-      f.src = `https://www.youtube-nocookie.com/embed/${vid}?autoplay=1&playsinline=1&rel=0${start ? `&start=${start}` : ''}${end ? `&end=${end}` : ''}`;
-      f.title = title || 'YouTube';
-      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-      f.allowFullscreen = true;
-      f.className = 'hub-video-player';
-      return f;
-    };
-
-    /* 링크가 하나인 덱: 큰 썸네일 → 플레이어. 아래 줄의 구간 알약도 같은 자리에서 그 구간을 튼다. */
-    document.querySelectorAll('.hub-video').forEach((box) => {
-      const btn = box.querySelector('.hub-video-frame');
-      if (!btn) return;
-      const vid = btn.dataset.vid;
-      const title = btn.getAttribute('aria-label');
-      btn.addEventListener('click', () => btn.replaceWith(frame(vid, btn.dataset.start, null, title)), { once: true });
-      box.querySelectorAll('.hub-part').forEach((chip) => {
-        chip.addEventListener('click', (e) => {
-          e.preventDefault();
-          e.stopPropagation();
-          const now = box.querySelector('.hub-video-frame, .hub-video-player');
-          now?.replaceWith(frame(vid, chip.dataset.start, chip.dataset.end, title));
-        });
-      });
+    document.querySelectorAll('.hub-video-frame').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const f = document.createElement('iframe');
+        f.src = `https://www.youtube-nocookie.com/embed/${btn.dataset.vid}?autoplay=1&playsinline=1&rel=0${btn.dataset.start ? `&start=${btn.dataset.start}` : ''}`;
+        f.title = btn.getAttribute('aria-label') || 'YouTube';
+        f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        f.allowFullscreen = true;
+        f.className = 'hub-video-player';
+        btn.replaceWith(f);
+      }, { once: true });
     });
 
-    /* 링크가 여럿인 덱: 줄을 누르면 그 아래에 플레이어를 열고 재생, 다시 누르면 닫는다. 한 번에 하나만.
-       줄 안의 구간 알약을 누르면 (열려 있어도) 그 구간으로 다시 연다. */
+    /* 링크가 여럿인 덱: 줄을 누르면 그 아래에 플레이어를 열고 재생, 다시 누르면 닫는다. 한 번에 하나만. */
     const close = (row) => {
       row.setAttribute('aria-expanded', 'false');
       row.nextElementSibling?.classList.contains('hub-video-inline') && row.nextElementSibling.remove();
     };
     document.querySelectorAll('.hub-video-row').forEach((row) => {
-      row.addEventListener('click', (e) => {
-        const chip = e.target.closest('.hub-part');
+      row.addEventListener('click', () => {
         const open = row.getAttribute('aria-expanded') === 'true';
         document.querySelectorAll('.hub-video-row[aria-expanded="true"]').forEach(close);
-        if (open && !chip) return;
+        if (open) return;
         const box = document.createElement('div');
         box.className = 'hub-video hub-video-inline';
-        box.appendChild(frame(row.dataset.vid, chip ? chip.dataset.start : row.dataset.start, chip?.dataset.end,
-          row.querySelector('.hub-row-label')?.textContent.trim()));
+        const f = document.createElement('iframe');
+        f.src = `https://www.youtube-nocookie.com/embed/${row.dataset.vid}?autoplay=1&playsinline=1&rel=0${row.dataset.start ? `&start=${row.dataset.start}` : ''}`;
+        f.title = row.querySelector('.hub-row-label')?.textContent.trim() || 'YouTube';
+        f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        f.allowFullscreen = true;
+        f.className = 'hub-video-player';
+        box.appendChild(f);
         row.after(box);
         row.setAttribute('aria-expanded', 'true');
       });

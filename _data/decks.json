@@ -24,26 +24,6 @@
     "icon": "youtube",
     "start": 24,
     "at": "0:24",
-    "parts": [
-     {
-      "start": 24,
-      "end": 42,
-      "at": "0:24",
-      "to": "0:42"
-     },
-     {
-      "start": 121,
-      "end": 139,
-      "at": "2:01",
-      "to": "2:19"
-     },
-     {
-      "start": 192,
-      "end": 213,
-      "at": "3:12",
-      "to": "3:33"
-     }
-    ],
     "thumb": "/assets/img/decks/sns-sustain-tf45912860b.webp"
    },
    {
@@ -58,14 +38,6 @@
     "icon": "youtube",
     "start": 167,
     "at": "2:47",
-    "parts": [
-     {
-      "start": 167,
-      "end": 226,
-      "at": "2:47",
-      "to": "3:46"
-     }
-    ],
     "thumb": "/assets/img/decks/sns-sustain-taee2b2f069.webp"
    }
   ]

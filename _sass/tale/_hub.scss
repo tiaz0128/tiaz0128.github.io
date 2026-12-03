@@ -990,15 +990,6 @@
     padding: 0.28rem 0.6rem;
     width: fit-content;
   }
-
-  /* 쓴 구간이 여럿이면 한 줄에 알약을 나란히, 누르면 그 구간부터 재생 (link.parts, 작가 2026-12-03) */
-  &-row-parts {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0 0.3rem;
-
-    .hub-part { cursor: pointer; }
-  }
 }
 
 /* 도구 목록 덱의 로고 말풍선 (component/deck.html 스크립트가 body 에 붙인다) */
