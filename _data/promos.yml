@@ -18,3 +18,14 @@
   url: https://dreamina.capcut.com/sv2/ZSsM3PJ6B/
   image: /assets/img/promo/dreamina-bf.webp
   until: 2026-12-16   # AhaCreator 계약: 프로필 링크 14일 (12-02 게시)
+
+- sponsor: Tripo
+  label: "Tripo 초대코드 JJWF43"
+  label_en: "Tripo invite code JJWF43"
+  note: "신규 가입자만 · 무료 크레딧 500 + 첫 달 구독 60% 할인 · 가입 후 24시간 안에 코드 입력"
+  note_en: "New users only · 500 free credits + 60% off your first month · enter the code within 24 hours of signing up"
+  cta: "혜택 받기"
+  cta_en: "Get the offer"
+  url: https://studio.tripo3d.ai/home?invite_code=JJWF43&utm_source=Instagram&utm_medium=kol&utm_campaign=kol_tiaz.dev
+  image: /assets/img/promo/tripo-canvas.webp
+  until: 2026-12-11   # Tec-do brief: bio link 7 days (12-04 게시)

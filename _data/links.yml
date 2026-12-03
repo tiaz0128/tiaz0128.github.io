@@ -35,30 +35,6 @@
 # source: 'decks' 는 _data/decks.json 을 자동으로 채운다 — 카드뉴스마다 그 덱에 나온 링크.
 #            howtodraw.cloud 의 `python3 tools/card_kit.py blog` 가 덱 폴더의 links.json 에서 만든다.
 #            이 파일도 decks.json 도 손으로 고치지 않는다. 내보낸 덱이 없으면 구역째 안 그려진다.
-- category: 협찬
-  category_en: Sponsored
-  category_ja: "スポンサー"
-  category_zh: "赞助"
-  category_es: "Patrocinado"
-  category_it: "Sponsorizzato"
-  category_fr: "Sponsorisé"
-  links:
-    - label: "Tripo — 초대코드 JJWF43"
-      note: "신규 가입자만 · 무료 크레딧 500 + 첫 달 구독 60% 할인 · 가입 후 24시간 안에 코드 입력"
-      label_en: "Tripo — invite code JJWF43"
-      label_ja: "Tripo — 招待コード JJWF43"
-      label_zh: "Tripo — 邀请码 JJWF43"
-      label_es: "Tripo — código de invitación JJWF43"
-      label_it: "Tripo — codice invito JJWF43"
-      label_fr: "Tripo — code d’invitation JJWF43"
-      note_en: "New users only · 500 free credits + 60% off your first month · enter the code within 24 hours of signing up"
-      note_ja: "新規ユーザー限定 · 無料クレジット500 + 初月60%オフ · 登録後24時間以内にコード入力"
-      note_zh: "仅限新用户 · 500 免费积分 + 首月订阅立减 60% · 注册后 24 小时内输入邀请码"
-      note_es: "Solo usuarios nuevos · 500 créditos gratis + 60 % de descuento el primer mes · introduce el código en las 24 h tras registrarte"
-      note_it: "Solo nuovi utenti · 500 crediti gratuiti + 60% di sconto sul primo mese · inserisci il codice entro 24 ore dalla registrazione"
-      note_fr: "Nouveaux utilisateurs uniquement · 500 crédits gratuits + 60 % sur le premier mois · saisissez le code dans les 24 h après l’inscription"
-      url: "https://studio.tripo3d.ai/home?invite_code=JJWF43&utm_source=Instagram&utm_medium=kol&utm_campaign=kol_tiaz.dev"
-
 - category: 카드뉴스에 나온 링크
   category_en: Links from my card news
   category_ja: "カードニュースに出てきたリンク"
