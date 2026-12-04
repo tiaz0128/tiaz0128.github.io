@@ -14,12 +14,12 @@
     "card": 7,
     "label": "Y Combinator",
     "note": "안드레이 카파시 — Software Is Changing (Again)",
-    "url": "https://www.youtube.com/watch?v=LCEmiRjPEtQ&t=2004s",
+    "url": "https://www.youtube.com/watch?v=LCEmiRjPEtQ&t=1994s",
     "icon": "youtube",
     "label_en": "Y Combinator",
     "note_en": "Andrej Karpathy — Software Is Changing (Again)",
-    "start": 2004,
-    "at": "33:24",
+    "start": 1994,
+    "at": "33:14",
     "thumb": "/assets/img/decks/dev-cli-td46d7f15d3.webp"
    }
   ]
