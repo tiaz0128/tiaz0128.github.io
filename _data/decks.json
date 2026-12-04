@@ -1,5 +1,30 @@
 [
  {
+  "id": "dev-cli",
+  "date": "2026-12-04",
+  "published": "2026-12-04T13:47:45+0900",
+  "title": "콘텐츠 만드는 개발자의 무기 CLI, API",
+  "title_en": "A developer's weapons for making content: CLI and API",
+  "cards": 12,
+  "covers": {
+   "ko": "/assets/img/decks/dev-cli-ko.webp"
+  },
+  "links": [
+   {
+    "card": 6,
+    "label": "Y Combinator",
+    "note": "안드레이 카파시 — Software Is Changing (Again)",
+    "url": "https://www.youtube.com/watch?v=LCEmiRjPEtQ&t=2004s",
+    "icon": "youtube",
+    "label_en": "Y Combinator",
+    "note_en": "Andrej Karpathy — Software Is Changing (Again)",
+    "start": 2004,
+    "at": "33:24",
+    "thumb": "/assets/img/decks/dev-cli-td46d7f15d3.webp"
+   }
+  ]
+ },
+ {
   "id": "sns-sustain",
   "date": "2026-12-03",
   "published": "2026-12-03T13:07:18+0900",
