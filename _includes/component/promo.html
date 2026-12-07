@@ -15,7 +15,7 @@
   {%- for p in site.data.promos -%}
   {%- assign end_s = p.until | date: '%s' | plus: 86400 -%}
   {%- if p.until and end_s <= now_s -%}{%- continue -%}{%- endif %}
-  <a class="hub-promo" href="{{ p.url }}" target="_blank" rel="noopener sponsored"
+  <a class="hub-promo" href="{{ p.url }}" target="_blank" rel="noopener sponsored" data-sponsor="{{ p.sponsor | escape }}"
      {% if p.until %}data-until="{{ p.until | date: '%Y-%m-%d' }}T23:59:59+09:00"{% endif %}>
     {%- if p.image %}
     <span class="hub-promo-art"><img src="{{ p.image | prepend: site.baseurl }}" alt="" loading="eager"></span>

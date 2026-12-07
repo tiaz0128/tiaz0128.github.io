@@ -1,0 +1,49 @@
+{%- comment -%}
+  링크 페이지(/link/, /link/<id>/)의 클릭을 GA4 이벤트로 보낸다(작가, 2026-12-07: "광고 링크에 GA 기본으로 붙여주고").
+  head.html 의 gtag(G-94YE1WFEE7)를 그대로 쓴다 — 새 추적 도구는 없다. 페이지 전체에 위임 리스너 하나:
+
+    ad_click    협찬 카드(.hub-promo)   sponsor · link_text · link_url
+    link_click  그 밖의 모든 링크        link_area(덱 id / 구역 이름 / profile) · link_text · link_url
+    link_copy   "전부 복사" 버튼        link_area
+    video_play  페이지 안 유튜브 재생    link_area · video_id
+
+  보고서에서 sponsor · link_area · link_text 로 나눠 보려면 GA 관리 → 맞춤 정의 → 맞춤 측정기준(이벤트 범위)에
+  같은 이름으로 한 번 등록해야 한다(등록 전 데이터도 탐색·실시간에서는 보인다). 확인: GA → 보고서 → 실시간 /
+  참여도 → 이벤트, 또는 탐색. 위키 7000번대 "링크 페이지 클릭 측정" 노트.
+{%- endcomment -%}
+<script>
+(function () {
+  function send(name, params) {
+    if (typeof window.gtag !== 'function') return;
+    params.page_path = location.pathname;
+    window.gtag('event', name, params);
+  }
+  function clip(s) { return (s || '').replace(/\s+/g, ' ').trim().slice(0, 100); }
+  function area(el) {
+    var deck = el.closest('.hub-deck');
+    if (deck) return deck.id;
+    if (el.closest('.hub-profile, .hub-icons')) return 'profile';
+    var group = el.closest('.hub-group');
+    var title = group && group.querySelector('.hub-group-title');
+    return title ? clip(title.innerText) : 'page';
+  }
+  function label(a) {
+    return clip(a.dataset.name || a.getAttribute('aria-label') || a.title ||
+      (a.querySelector('.hub-row-label, .hub-promo-label') || a).innerText);   // innerText: only the shown language
+  }
+  document.addEventListener('click', function (e) {
+    var copy = e.target.closest('.hub-tools-copy');
+    if (copy) { send('link_copy', { link_area: area(copy) }); return; }
+    var vid = e.target.closest('[data-vid]');
+    if (vid) { send('video_play', { link_area: area(vid), video_id: vid.dataset.vid }); return; }
+    var a = e.target.closest('a[href]');
+    if (!a) return;
+    var url = clip(a.href);
+    if (a.classList.contains('hub-promo')) {
+      send('ad_click', { sponsor: clip(a.dataset.sponsor), link_text: label(a), link_url: url });
+    } else {
+      send('link_click', { link_area: area(a), link_text: label(a), link_url: url });
+    }
+  }, true);
+})();
+</script>
