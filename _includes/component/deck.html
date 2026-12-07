@@ -43,11 +43,13 @@
     주르륵 — 누르면 그 도구의 페이지로 간다. 마우스를 올리면 이름 · 용도 · 유료/무료가 뜬다(data-tip, 아래 스크립트).
     아래 버튼은 "이름 — 어떤 것 / 링크"를 텍스트로 복사한다(작가, 2026-11-23: "로고만 사각형 형태로 주르륵",
     "카테고리 나누지 말고 전부다", "호버하면 이름이랑 쓰는거 유료인지", "복사버튼 누르면 이름이랑 어떤건지 링크").
+    `link.tag`(links.json)가 있으면 유료/무료 대신 그 말이 툴팁과 복사 글에 선다 — 도구가 아닌 목록(협업 플랫폼:
+    "국내 · 가입한 곳")용, 2026-12-07.
   {%- endcomment %}
   <div class="hub-deck-links hub-tools">
     {%- capture copy_text -%}
     {%- for link in d.links -%}
-{{ link.label }}{% if link.ended %} ({{ link.ended_note | default: '서비스 종료' }}){% elsif link.paid %} (유료){% endif %} — {{ link.note }}
+{{ link.label }}{% if link.ended %} ({{ link.ended_note | default: '서비스 종료' }}){% elsif link.tag %} ({{ link.tag }}){% elsif link.paid %} (유료){% endif %} — {{ link.note }}
 {{ link.url }}
 
 {% endfor -%}
@@ -56,7 +58,7 @@
     {%- for link in d.links %}
       {%- comment -%} 끝난 서비스(links.json `ended`)는 회색 로고에 X — 덱에 실렸던 기록은 남긴다(작가, 2026-11-23: "소라는 단종된걸로 X 표시"). {%- endcomment %}
       <a class="hub-tool{% if link.ended %} is-ended{% endif %}" href="{{ link.url }}" target="_blank" rel="noopener" aria-label="{{ link.label }}{% if link.ended %} ({{ link.ended_note | default: '서비스 종료' }}){% endif %}"
-         data-name="{{ link.label | escape }}" data-note="{{ link.note | escape }}"{% if link.ended %} data-ended="1"{% endif %} data-paid="{% if link.ended %}{{ link.ended_note | default: '서비스 종료' | escape }}{% elsif link.paid %}유료{% else %}무료 · 오픈소스{% endif %}">
+         data-name="{{ link.label | escape }}" data-note="{{ link.note | escape }}"{% if link.ended %} data-ended="1"{% endif %} data-paid="{% if link.ended %}{{ link.ended_note | default: '서비스 종료' | escape }}{% elsif link.tag %}{{ link.tag | escape }}{% elsif link.paid %}유료{% else %}무료 · 오픈소스{% endif %}">
         <img src="{{ link.logo | prepend: site.baseurl }}" alt="" loading="lazy" width="64" height="64">
       </a>
     {%- endfor %}

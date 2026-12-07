@@ -1,5 +1,108 @@
 [
  {
+  "id": "collab-global",
+  "date": "2026-12-07",
+  "published": "2026-12-07T13:22:18+0900",
+  "title": "개발자가 경험한 국내·해외 협업",
+  "title_en": "Brand collaborations at home and abroad, from a developer",
+  "cards": 15,
+  "covers": {},
+  "directory": true,
+  "links": [
+   {
+    "card": 4,
+    "label": "뮤즈바이",
+    "note": "국내 인플루언서 광고 매칭",
+    "url": "https://influencer.museby.co.kr/home",
+    "icon": "web",
+    "group": "가입한 곳",
+    "label_en": "MUSE BY",
+    "note_en": "Korean influencer ad matching",
+    "logo": "/assets/img/decks/collab-global-logo-aaf67dceea.webp",
+    "tag": "국내 · 가입한 곳",
+    "thumb": "/assets/img/decks/collab-global-t9c735a6272.webp"
+   },
+   {
+    "card": 4,
+    "label": "글로우비",
+    "note": "캠페인 매칭 신청 (IT 카테고리 있음)",
+    "url": "https://glowb.io/ko/register",
+    "icon": "web",
+    "group": "가입한 곳",
+    "label_en": "glow.b",
+    "note_en": "Campaign matching sign-up",
+    "logo": "/assets/img/decks/collab-global-logo-f871c4bb55.webp",
+    "tag": "국내 · 가입한 곳",
+    "thumb": "/assets/img/decks/collab-global-t03dc28bd4f.webp"
+   },
+   {
+    "card": 4,
+    "label": "쿠팡 인플루언서",
+    "note": "상품 소개 협업 · 계정 연결로 가입",
+    "url": "https://influencers.coupang.com",
+    "icon": "web",
+    "group": "가입한 곳",
+    "label_en": "Coupang Influencers",
+    "note_en": "Product collaborations",
+    "logo": "/assets/img/decks/collab-global-logo-8a43abc580.webp",
+    "tag": "국내 · 가입한 곳",
+    "thumb": "/assets/img/decks/collab-global-tdf8ade9410.webp"
+   },
+   {
+    "card": 4,
+    "label": "레뷰",
+    "note": "체험단 · 인플루언서 마케팅",
+    "url": "https://www.revu.net",
+    "icon": "web",
+    "group": "더 찾아본 곳",
+    "label_en": "REVU",
+    "note_en": "Review campaigns",
+    "logo": "/assets/img/decks/collab-global-logo-e2293bacf2.webp",
+    "tag": "국내 · 더 찾아본 곳",
+    "thumb": "/assets/img/decks/collab-global-t13e3d617f0.webp"
+   },
+   {
+    "card": 4,
+    "label": "리뷰노트",
+    "note": "체험단 플랫폼",
+    "url": "https://www.reviewnote.co.kr",
+    "icon": "web",
+    "group": "더 찾아본 곳",
+    "label_en": "Reviewnote",
+    "note_en": "Review campaigns",
+    "logo": "/assets/img/decks/collab-global-logo-0e1cd1ba7c.webp",
+    "tag": "국내 · 더 찾아본 곳",
+    "thumb": "/assets/img/decks/collab-global-t040eff9ab1.webp"
+   },
+   {
+    "card": 4,
+    "label": "미블",
+    "note": "블로그 · 인스타그램 체험단",
+    "url": "https://www.mrblog.net",
+    "icon": "web",
+    "group": "더 찾아본 곳",
+    "label_en": "Mrblog",
+    "note_en": "Blog and Instagram campaigns",
+    "logo": "/assets/img/decks/collab-global-logo-06775f148d.webp",
+    "tag": "국내 · 더 찾아본 곳",
+    "thumb": "/assets/img/decks/collab-global-t9caec65b0a.webp"
+   },
+   {
+    "card": 8,
+    "label": "AhaCreator",
+    "note": "해외 AI 브랜드 딜 · 단가 설정",
+    "url": "https://creator.ahacreator.com/",
+    "icon": "web",
+    "group": "가입한 곳",
+    "label_en": "AhaCreator",
+    "note_en": "Global AI brand deals",
+    "logo": "/assets/img/decks/collab-global-logo-300d5135df.webp",
+    "tag": "해외 · 가입한 곳",
+    "thumb": "/assets/img/decks/collab-global-t1c2fedd0af.webp"
+   }
+  ]
+ },
+ {
   "id": "dev-cli",
   "date": "2026-12-04",
   "published": "2026-12-04T13:47:45+0900",
