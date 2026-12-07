@@ -79,6 +79,8 @@
       </a>
     {%- endfor %}
     </div>
+    {%- comment -%} 파일을 나눠 주는 덱(`download`)은 복사 버튼 대신 그 파일 버튼 하나(작가, 2026-12-07: "전부 복사 버튼은 빼면 될듯"). {%- endcomment %}
+    {%- unless d.download %}
     <textarea class="hub-tools-text" hidden readonly>{{ copy_text | strip | escape }}</textarea>
     {%- comment -%} 복사 아이콘 + 글. 누르면 체크 아이콘과 "복사했어요"로 2초 바뀐다(작가, 2026-11-23). {%- endcomment %}
     <button class="hub-tools-copy" type="button">
@@ -91,6 +93,7 @@
         {% include component/tr.html ko="복사했어요" en="Copied" %}
       </span>
     </button>
+    {%- endunless %}
     {%- include component/deck-download.html d=d %}
   </div>
   {%- else %}

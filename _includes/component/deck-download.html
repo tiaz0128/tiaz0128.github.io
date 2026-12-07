@@ -6,7 +6,7 @@
 {%- if include.d.download %}
 {%- assign dl = include.d.download %}
 <a class="hub-download" href="{{ dl.url | prepend: site.baseurl }}" download data-name="{{ dl.label | escape }}">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+  <svg class="hub-download-file" viewBox="0 0 32 40" aria-hidden="true"><path d="M3 1h18l8 8v28a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2z" fill="#fff" stroke="#d8d2c8" stroke-width="1.5"/><path d="M21 1v8h8" fill="none" stroke="#d8d2c8" stroke-width="1.5"/><rect x="0" y="20" width="24" height="11" rx="2" fill="#e03131"/><text x="12" y="28.6" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="8.4" fill="#fff">PDF</text></svg>
   <span class="hub-row-text">
     <span class="hub-row-label">{% include component/tr-of.html o=dl k='label' %}</span>
     {%- if dl.note %}<span class="hub-row-note">{% include component/tr-of.html o=dl k='note' %}</span>{% endif %}

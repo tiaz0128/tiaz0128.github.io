@@ -798,21 +798,23 @@
     }
 
     /* a file the deck hands out (component/deck-download.html): the cards' orange, under the copy button */
+    /* 복사 버튼과 같은 무게 — 튀지 않게, PDF 파일 아이콘 하나로 무엇인지 말한다(작가, 2026-12-07: "버튼이 너무 튄다 좀 간단하게"). */
     .hub-download {
       align-items: center;
-      background: #e8590c;
+      background: rgba(255, 255, 255, .06);
+      border: 1px solid rgba(255, 255, 255, .12);
       border-radius: 0.6rem;
-      color: #fff;
+      color: $default-color;
       display: flex;
       gap: 0.7rem;
-      margin-top: 0.6rem;
-      padding: 0.75rem 0.9rem;
+      margin-top: 1rem;
+      padding: 0.6rem 0.8rem;
       text-decoration: none;
+      transition: border-color .15s ease;
 
-      svg { flex: none; height: 1.3rem; width: 1.3rem; }
-      .hub-row-label { color: #fff; font-weight: 800; }
-      .hub-row-note { color: rgba(255, 255, 255, .85); }
-      &:hover { filter: brightness(1.06); }
+      .hub-download-file { flex: none; height: 1.9rem; width: 1.5rem; }
+      .hub-row-label { font-weight: 700; }
+      &:hover { border-color: rgba(255, 255, 255, .3); }
     }
 
     .hub-tools-copy {
