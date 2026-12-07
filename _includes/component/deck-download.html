@@ -1,0 +1,15 @@
+{%- comment -%}
+  덱이 나눠 주는 파일 하나(links.json `download` → card_kit blog → decks.json `download`: url · label · note).
+  작가(2026-12-07): "블로그 다운로드 링크 만들어두자 … 댓글 호응도를 보고 싶은데" — 카드는 댓글로 DM을 약속하고, 블로그는
+  누구나 받게 둔다. 누른 수는 GA의 file_download 와 hub_track 의 link_click(link_area = 덱 id)으로 센다.
+{%- endcomment -%}
+{%- if include.d.download %}
+{%- assign dl = include.d.download %}
+<a class="hub-download" href="{{ dl.url | prepend: site.baseurl }}" download data-name="{{ dl.label | escape }}">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+  <span class="hub-row-text">
+    <span class="hub-row-label">{% include component/tr-of.html o=dl k='label' %}</span>
+    {%- if dl.note %}<span class="hub-row-note">{% include component/tr-of.html o=dl k='note' %}</span>{% endif %}
+  </span>
+</a>
+{%- endif %}

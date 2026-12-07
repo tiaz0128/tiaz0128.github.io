@@ -10,6 +10,12 @@
    "ko": "/assets/img/decks/collab-global-ko.webp"
   },
   "directory": true,
+  "download": {
+   "url": "/assets/files/decks/collab-global-onepager.pdf",
+   "label": "협업 사이트 한 장 정리 (PDF)",
+   "note": "카드에 나온 국내·해외 협업 사이트의 특징과 링크, 계약 체크리스트",
+   "label_en": "Collaboration sites on one page (PDF)"
+  },
   "links": [
    {
     "card": 4,
