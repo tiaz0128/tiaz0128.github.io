@@ -798,16 +798,20 @@
     }
 
     /* a file the deck hands out (component/deck-download.html): the cards' orange, under the copy button */
-    /* 덱 머리의 작은 로고 줄 — 무엇이 들었나(PDF · 유튜브 · 링크) */
+    /* 화살표가 margin-left:auto 로 오른쪽에 붙으니, 로고가 있으면 로고가 그 자리를 맡는다 */
+    .hub-deck-kinds { margin-left: auto; }
+    .hub-deck-kinds + .hub-deck-chev { margin-left: 0; }
+
+    /* 덱 머리 오른쪽, 펼침 화살표 옆의 로고 — 무엇이 들었나(PDF · 유튜브 · 링크) */
     .hub-deck-kinds {
       align-items: center;
-      color: rgba(255, 255, 255, .55);
+      color: rgba(255, 255, 255, .7);
       display: flex;
-      gap: 0.4rem;
-      margin-top: 0.3rem;
+      flex: none;
+      gap: 0.5rem;
 
       .hub-kind { display: inline-flex; }
-      .hub-kind svg { display: block; height: 0.95rem; width: auto; }
+      .hub-kind svg { display: block; height: 1.5rem; width: auto; }
     }
 
     /* 복사 버튼과 같은 무게 — 튀지 않게, PDF 파일 아이콘 하나로 무엇인지 말한다(작가, 2026-12-07: "버튼이 너무 튄다 좀 간단하게"). */
