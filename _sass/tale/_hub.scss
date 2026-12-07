@@ -812,6 +812,7 @@
 
       .hub-kind { display: inline-flex; }
       .hub-kind svg { display: block; height: 1.5rem; width: auto; }
+      .hub-kind-pdf svg { height: 1.95rem; }   /* the page shape is narrow; taller so it weighs as the YouTube mark ("PDF 크기가 좀 작은듯") */
     }
 
     /* 복사 버튼과 같은 무게 — 튀지 않게, PDF 파일 아이콘 하나로 무엇인지 말한다(작가, 2026-12-07: "버튼이 너무 튄다 좀 간단하게"). */
