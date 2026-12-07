@@ -31,6 +31,20 @@
       <span class="hub-row-label">{% include component/tr-of.html o=d k='title' %}</span>
       {%- assign n = d.links | size -%}
       <span class="hub-row-meta">{{ d.date }} · {% capture c_ko %}링크 {{ n }}개{% endcapture %}{% capture c_en %}{{ n }} link{% if n != 1 %}s{% endif %}{% endcapture %}{% capture c_ja %}リンク {{ n }} 件{% endcapture %}{% capture c_zh %}{{ n }} 个链接{% endcapture %}{% capture c_es %}{{ n }} enlace{% if n != 1 %}s{% endif %}{% endcapture %}{% capture c_it %}{{ n }} link{% endcapture %}{% capture c_fr %}{{ n }} lien{% if n != 1 %}s{% endif %}{% endcapture %}{% include component/tr.html ko=c_ko en=c_en ja=c_ja zh=c_zh es=c_es it=c_it fr=c_fr %}</span>
+      {%- comment -%}
+        무엇이 들었나 작은 로고로(작가, 2026-12-07: "PDF 다운로드가 있으면 PDF 로고 … 영상이면 유튜브 사이트면 링크 …
+        리스트에 뭐가 있는지 간단한 로고로 바로 알수 있게"): PDF(`download`) · 유튜브 영상(youtube.com / youtu.be) ·
+        그 밖의 사이트 링크, 있는 것만 이 순서로.
+      {%- endcomment -%}
+      {%- assign has_yt = false -%}{%- assign has_site = false -%}
+      {%- for link in d.links -%}
+        {%- if link.url contains 'youtube.com' or link.url contains 'youtu.be' -%}{%- assign has_yt = true -%}{%- else -%}{%- assign has_site = true -%}{%- endif -%}
+      {%- endfor %}
+      <span class="hub-deck-kinds">
+        {%- if d.download %}<span class="hub-kind" title="PDF"><svg viewBox="0 0 32 40" aria-label="PDF"><path d="M3 1h18l8 8v28a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2z" fill="#fff" stroke="#d8d2c8" stroke-width="1.5"/><path d="M21 1v8h8" fill="none" stroke="#d8d2c8" stroke-width="1.5"/><rect x="0" y="20" width="24" height="11" rx="2" fill="#e03131"/><text x="12" y="28.6" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="8.4" fill="#fff">PDF</text></svg></span>{% endif %}
+        {%- if has_yt %}<span class="hub-kind" title="YouTube"><svg viewBox="0 0 28 20" aria-label="YouTube"><rect width="28" height="20" rx="5" fill="#ff0000"/><path d="M11 5.5v9l7.5-4.5z" fill="#fff"/></svg></span>{% endif %}
+        {%- if has_site %}<span class="hub-kind" title="Link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-label="Link"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></span>{% endif %}
+      </span>
     </span>
     <span class="hub-deck-chev" aria-hidden="true">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
