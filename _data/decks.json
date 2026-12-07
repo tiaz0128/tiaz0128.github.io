@@ -5,8 +5,10 @@
   "published": "2026-12-07T13:22:18+0900",
   "title": "개발자가 경험한 국내·해외 협업",
   "title_en": "Brand collaborations at home and abroad, from a developer",
-  "cards": 15,
-  "covers": {},
+  "cards": 16,
+  "covers": {
+   "ko": "/assets/img/decks/collab-global-ko.webp"
+  },
   "directory": true,
   "links": [
    {
@@ -20,6 +22,10 @@
     "note_en": "Korean influencer ad matching",
     "logo": "/assets/img/decks/collab-global-logo-aaf67dceea.webp",
     "tag": "국내 · 가입한 곳",
+    "features": [
+     "국내 인플루언서 광고 매칭 플랫폼",
+     "에이전시를 거쳐 IT 제안(라이너)을 받은 곳"
+    ],
     "thumb": "/assets/img/decks/collab-global-t9c735a6272.webp"
    },
    {
@@ -33,6 +39,10 @@
     "note_en": "Campaign matching sign-up",
     "logo": "/assets/img/decks/collab-global-logo-f871c4bb55.webp",
     "tag": "국내 · 가입한 곳",
+    "features": [
+     "카테고리에 IT가 있어요",
+     "프로필 정보를 넣어 두면 브랜드가 먼저 연락해요"
+    ],
     "thumb": "/assets/img/decks/collab-global-t03dc28bd4f.webp"
    },
    {
@@ -46,6 +56,10 @@
     "note_en": "Product collaborations",
     "logo": "/assets/img/decks/collab-global-logo-8a43abc580.webp",
     "tag": "국내 · 가입한 곳",
+    "features": [
+     "쿠팡 상품을 소개하는 콘텐츠로 수익",
+     "SNS 계정을 연결해서 가입"
+    ],
     "thumb": "/assets/img/decks/collab-global-tdf8ade9410.webp"
    },
    {
@@ -59,6 +73,10 @@
     "note_en": "Review campaigns",
     "logo": "/assets/img/decks/collab-global-logo-e2293bacf2.webp",
     "tag": "국내 · 더 찾아본 곳",
+    "features": [
+     "체험단 · 인플루언서 마케팅",
+     "블로그 · 인스타그램 · 유튜브 캠페인"
+    ],
     "thumb": "/assets/img/decks/collab-global-t13e3d617f0.webp"
    },
    {
@@ -72,6 +90,10 @@
     "note_en": "Review campaigns",
     "logo": "/assets/img/decks/collab-global-logo-0e1cd1ba7c.webp",
     "tag": "국내 · 더 찾아본 곳",
+    "features": [
+     "체험단 플랫폼",
+     "제품 · 방문 체험 후 리뷰"
+    ],
     "thumb": "/assets/img/decks/collab-global-t040eff9ab1.webp"
    },
    {
@@ -85,10 +107,14 @@
     "note_en": "Blog and Instagram campaigns",
     "logo": "/assets/img/decks/collab-global-logo-06775f148d.webp",
     "tag": "국내 · 더 찾아본 곳",
+    "features": [
+     "블로그 · 인스타그램 체험단",
+     "국내 상품 협업 위주"
+    ],
     "thumb": "/assets/img/decks/collab-global-t9caec65b0a.webp"
    },
    {
-    "card": 8,
+    "card": 5,
     "label": "AhaCreator",
     "note": "해외 AI 브랜드 딜 · 단가 설정",
     "url": "https://creator.ahacreator.com/",
@@ -98,7 +124,86 @@
     "note_en": "Global AI brand deals",
     "logo": "/assets/img/decks/collab-global-logo-300d5135df.webp",
     "tag": "해외 · 가입한 곳",
+    "featured": true,
+    "featured_note": "제가 해외 딜을 받는 곳",
+    "features": [
+     "해외 AI 브랜드 딜이 대부분",
+     "채널을 연동하면 내 채널의 단가 범위가 보여요",
+     "관심 → 단가 협상 → 대본 → 초안 → 게시 → 정산"
+    ],
     "thumb": "/assets/img/decks/collab-global-t1c2fedd0af.webp"
+   },
+   {
+    "card": 5,
+    "label": "Tec-Do",
+    "note": "메일로 협업 제안이 온 해외 에이전시 (Tripo)",
+    "url": "https://www.tec-do.com/en/",
+    "icon": "web",
+    "logo": "/assets/img/decks/collab-global-logo-d23bde275e.webp",
+    "group": "협업한 곳",
+    "label_en": "Tec-Do",
+    "note_en": "Overseas agency that reached out by email (Tripo)",
+    "tag": "해외 · 메일로 온 에이전시",
+    "features": [
+     "해외 AI 마케팅 테크 기업 · 에이전시",
+     "메일로 제안이 와요 (Tripo 협업)",
+     "진행이 길고, 단가를 직접 불러야 했어요"
+    ],
+    "thumb": "/assets/img/decks/collab-global-tc22556ea07.webp"
+   },
+   {
+    "card": 5,
+    "label": "Passionfroot",
+    "note": "B2B · 테크 크리에이터의 광고 슬롯 스토어",
+    "url": "https://www.passionfroot.me/creators",
+    "icon": "web",
+    "logo": "/assets/img/decks/collab-global-logo-4f15803e23.webp",
+    "group": "더 찾아본 곳",
+    "label_en": "Passionfroot",
+    "note_en": "Storefront for B2B and tech creators' ad slots",
+    "tag": "해외 · 더 찾아본 곳",
+    "features": [
+     "광고 슬롯을 파는 내 스토어 페이지",
+     "B2B · 테크 브랜드와 연결 (뉴스레터 · 유튜브 등)",
+     "네트워크 딜엔 수수료가 있어요 — 가입 전 확인"
+    ],
+    "thumb": "/assets/img/decks/collab-global-t5ffc0529dd.webp"
+   },
+   {
+    "card": 5,
+    "label": "Agentio",
+    "note": "AI로 매칭하는 크리에이터 광고 마켓 (유튜브)",
+    "url": "https://www.agentio.com/creators",
+    "icon": "web",
+    "logo": "/assets/img/decks/collab-global-logo-0dee24b468.webp",
+    "group": "더 찾아본 곳",
+    "label_en": "Agentio",
+    "note_en": "AI-native creator ad marketplace (YouTube)",
+    "tag": "해외 · 더 찾아본 곳",
+    "features": [
+     "브랜드가 영상 속 광고를 사는 마켓",
+     "AI 매칭 · 유튜브 중심",
+     "크리에이터는 무료 가입"
+    ],
+    "thumb": "/assets/img/decks/collab-global-t21e034ec06.webp"
+   },
+   {
+    "card": 5,
+    "label": "ThoughtLeaders",
+    "note": "유튜브 스폰서십 네트워크",
+    "url": "https://www.thoughtleaders.io/for-creators",
+    "icon": "web",
+    "logo": "/assets/img/decks/collab-global-logo-1e3ee7e351.webp",
+    "group": "더 찾아본 곳",
+    "label_en": "ThoughtLeaders",
+    "note_en": "YouTube sponsorship network",
+    "tag": "해외 · 더 찾아본 곳",
+    "features": [
+     "유튜브 스폰서십 네트워크",
+     "1만 명 넘는 크리에이터가 참여",
+     "무료 가입"
+    ],
+    "thumb": "/assets/img/decks/collab-global-t248600168c.webp"
    }
   ]
  },

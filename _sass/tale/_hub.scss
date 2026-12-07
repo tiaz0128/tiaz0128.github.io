@@ -773,6 +773,30 @@
       }
     }
 
+    /* the featured link (links.json `featured`): first, a whole row of the grid, logo + name + a tag, the cards' orange */
+    .hub-tool.is-featured {
+      border: 2px solid #e8590c;
+      box-shadow: 0 0 0 3px rgba(232, 89, 12, .25);
+      color: #2b2b2b;
+      gap: 0.5rem;
+      grid-column: 1 / -1;
+      justify-content: flex-start;
+      padding: 0.35rem 0.7rem 0.35rem 0.4rem;
+      width: auto;
+
+      img { flex: none; height: 100%; width: auto; aspect-ratio: 1; }
+      .hub-tool-name { font: 800 0.95rem $sans-serif; white-space: nowrap; }
+      .hub-tool-pick {
+        background: #e8590c;
+        border-radius: 999px;
+        color: #fff;
+        font: 700 0.72rem $sans-serif;
+        margin-left: auto;
+        padding: 0.15rem 0.55rem;
+        white-space: nowrap;
+      }
+    }
+
     .hub-tools-copy {
       background: rgba(255, 255, 255, .06);
       border: 1px solid rgba(255, 255, 255, .12);
