@@ -1,5 +1,28 @@
 [
  {
+  "id": "insta-moving-cards",
+  "date": "2026-12-09",
+  "published": "2026-12-09T10:47:21+0900",
+  "title": "개발자가 말하는 움직이는 카드뉴스 만드는 법",
+  "title_en": "How to make moving card news, from a developer",
+  "cards": 10,
+  "covers": {
+   "ko": "/assets/img/decks/insta-moving-cards-ko.webp"
+  },
+  "links": [
+   {
+    "card": 3,
+    "label": "cardnews-mini",
+    "note": "움직이는 카드뉴스를 에이전트에게 말로 시켜 만드는 미니 프로젝트",
+    "url": "https://github.com/tiaz0128/cardnews-mini",
+    "icon": "github",
+    "label_en": "cardnews-mini",
+    "note_en": "A small project that turns card news into moving videos — told to an agent",
+    "thumb": "/assets/img/decks/insta-moving-cards-t995793e48a.webp"
+   }
+  ]
+ },
+ {
   "id": "collab-global",
   "date": "2026-12-07",
   "published": "2026-12-07T13:22:18+0900",
