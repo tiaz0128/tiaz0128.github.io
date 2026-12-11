@@ -36,14 +36,20 @@
       무엇이 들었나 로고로, 머리 오른쪽 펼침 화살표 옆에 크게(작가, 2026-12-07: "PDF 다운로드가 있으면 PDF 로고 … 영상이면 유튜브 사이트면 링크 …
       리스트에 뭐가 있는지 간단한 로고로 바로 알수 있게"): PDF(`download`) · 유튜브 영상(youtube.com / youtu.be)
       있는 것만(사이트 링크 아이콘은 뺐다 — "링크 로고는 빼고 어차피 PDF 줄거 같으니까"). 처음엔 날짜 아래 작은 줄이었다 — "잘 안보인다 row 따로 하지말고 오른쪽에 좀더 크게".
+      2026-12-11 작가: "유튜브 PDF는 있는데 링크만 있는 경우나, 깃허브인 경우는 로고가 없네" — GitHub 저장소가 있으면 GitHub
+      마크, PDF·유튜브·GitHub 어느 것도 없는 덱(사이트 링크만)은 링크 아이콘 하나.
     {%- endcomment -%}
     {%- assign has_yt = false -%}
+    {%- assign has_gh = false -%}
     {%- for link in d.links -%}
       {%- if link.url contains 'youtube.com' or link.url contains 'youtu.be' -%}{%- assign has_yt = true -%}{%- endif -%}
+      {%- if link.url contains 'github.com' -%}{%- assign has_gh = true -%}{%- endif -%}
     {%- endfor %}
     <span class="hub-deck-kinds">
       {%- if d.download %}<span class="hub-kind hub-kind-pdf" title="PDF"><svg viewBox="0 0 32 40" aria-label="PDF"><path d="M3 1h18l8 8v28a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2z" fill="#fff" stroke="#d8d2c8" stroke-width="1.5"/><path d="M21 1v8h8" fill="none" stroke="#d8d2c8" stroke-width="1.5"/><rect x="0" y="20" width="24" height="11" rx="2" fill="#e03131"/><text x="12" y="28.6" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="8.4" fill="#fff">PDF</text></svg></span>{% endif %}
       {%- if has_yt %}<span class="hub-kind" title="YouTube"><svg viewBox="0 0 28 20" aria-label="YouTube"><rect width="28" height="20" rx="5" fill="#ff0000"/><path d="M11 5.5v9l7.5-4.5z" fill="#fff"/></svg></span>{% endif %}
+      {%- if has_gh %}<span class="hub-kind" title="GitHub"><svg viewBox="0 0 16 16" aria-label="GitHub"><path fill="#e6edf3" d="M8 0c4.42 0 8 3.58 8 8a8.01 8.01 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38c0-.27.01-1.13.01-2.2c0-.75-.25-1.23-.54-1.48c1.78-.2 3.65-.88 3.65-3.95c0-.88-.31-1.59-.82-2.15c.08-.2.36-1.02-.08-2.12c0 0-.67-.22-2.2.82c-.64-.18-1.32-.27-2-.27s-1.36.09-2 .27c-1.53-1.03-2.2-.82-2.2-.82c-.44 1.1-.16 1.92-.08 2.12c-.51.56-.82 1.28-.82 2.15c0 3.06 1.86 3.75 3.64 3.95c-.23.2-.44.55-.51 1.07c-.46.21-1.61.55-2.33-.66c-.15-.24-.6-.83-1.23-.82c-.67.01-.27.38.01.53c.34.19.73.9.82 1.13c.16.45.68 1.31 2.69.94c0 .67.01 1.3.01 1.49c0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8"/></svg></span>{% endif %}
+      {%- unless d.download or has_yt or has_gh %}<span class="hub-kind hub-kind-link" title="Link"><svg viewBox="0 0 24 24" fill="none" stroke="#e6edf3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Link"><path d="M10.2 13.8a4.2 4.2 0 0 0 6.3.45l2.5-2.5a4.2 4.2 0 0 0-5.94-5.94l-1.43 1.42"/><path d="M13.8 10.2a4.2 4.2 0 0 0-6.3-.45l-2.5 2.5a4.2 4.2 0 0 0 5.94 5.94l1.42-1.42"/></svg></span>{% endunless %}
     </span>
     <span class="hub-deck-chev" aria-hidden="true">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
@@ -169,7 +175,9 @@
       {%- if link.thumb %}
       <span class="hub-row-thumb">
         <img src="{{ link.thumb | prepend: site.baseurl }}" alt="" loading="lazy" width="320" height="180">
-        {%- if link.icon %}<span class="hub-row-badge">{% include component/link-icon.html name=link.icon %}</span>{% endif -%}
+        {%- comment -%} 아이콘이 없고 로고만 있는 링크도 배지를 단다(2026-12-11, Muse 가입 링크의 빈 귀퉁이). {%- endcomment -%}
+        {%- if link.icon %}<span class="hub-row-badge">{% include component/link-icon.html name=link.icon %}</span>
+        {%- elsif link.logo %}<span class="hub-row-badge"><img class="hub-ico" src="{{ link.logo | prepend: site.baseurl }}" alt="" loading="lazy"></span>{% endif -%}
       </span>
       {%- else %}
       <span class="hub-row-ico">
