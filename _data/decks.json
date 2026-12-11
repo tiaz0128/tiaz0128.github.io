@@ -1,5 +1,37 @@
 [
  {
+  "id": "muse-join",
+  "date": "2026-12-11",
+  "published": "2026-12-11T11:10:41+0900",
+  "title": "Muse 가입하고 토큰 10억 개 받기",
+  "cards": 10,
+  "covers": {
+   "ko": "/assets/img/decks/muse-join-ko.webp"
+  },
+  "links": [
+   {
+    "card": 1,
+    "label": "Muse 한국 출시 기사",
+    "note": "Korea Times, 2026-12-10",
+    "url": "https://www.koreatimes.co.kr/business/tech-science/20261210/metas-muse-enters-korea-as-ai-agent-race-heats-up",
+    "icon": "article",
+    "label_en": "Muse launches in Korea",
+    "note_en": "Korea Times, 2026-12-10",
+    "thumb": "/assets/img/decks/muse-join-t1a9c72060b.webp"
+   },
+   {
+    "card": 5,
+    "label": "Muse 가입하기",
+    "note": "휴대폰 번호로 가입 → 48시간 안에 코드 WYZXUW",
+    "url": "https://muse.ai/join",
+    "logo": "/assets/img/decks/muse-join-logo-d129e372d7.webp",
+    "label_en": "Join Muse",
+    "note_en": "Redeem code WYZXUW within 48 hours",
+    "thumb": "/assets/img/decks/muse-join-t4e64df7dae.webp"
+   }
+  ]
+ },
+ {
   "id": "insta-moving-cards",
   "date": "2026-12-09",
   "published": "2026-12-09T10:47:21+0900",
